@@ -1,0 +1,4 @@
+equation_extractor:
+  mode: hybrid
+  pdf_backend: pymupdf
+  math_parser: latex_first

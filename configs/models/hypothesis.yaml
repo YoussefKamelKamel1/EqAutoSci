@@ -1,0 +1,4 @@
+hypothesis_generator:
+  grounding_mode: equation_graph
+  max_hypotheses: 5
+  temperature: 0.2

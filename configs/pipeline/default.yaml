@@ -1,0 +1,7 @@
+source_doc: sample_paper
+input_text: |
+  We consider the relation $F=ma$ and conservation law $E=m c^2$.
+  A secondary term is given by $\alpha x^2 + \beta x + \gamma$.
+seed: 42
+n: 500
+top_k: 3
